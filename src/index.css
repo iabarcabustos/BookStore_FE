@@ -1,0 +1,154 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Light theme (default) ─────────────────────────────────────────────── */
+:root {
+  --bg-page:            #f5f5f5;
+  --bg-surface:         #ffffff;
+  --bg-surface-alt:     #f8f9fb;
+  --bg-surface-raised:  #ffffff;
+  --border:             #e0e0e0;
+  --border-subtle:      #f0f0f0;
+
+  --text-primary:       #333333;
+  --text-secondary:     #555555;
+  --text-muted:         #888888;
+
+  --accent:             #1565c0;
+  --accent-hover-bg:    #e8f0fe;
+  --btn-primary-bg:     #1565c0;
+  --btn-primary-text:   #ffffff;
+
+  --danger:             #c62828;
+  --danger-hover-bg:    #ffebee;
+  --danger-text:        #c62828;
+
+  --price-color:        #2e7d32;
+  --stock-in:           #1565c0;
+  --stock-out:          #c62828;
+
+  --input-bg:           #ffffff;
+  --input-border:       #cccccc;
+  --input-text:         #333333;
+
+  --qty-btn-bg:         #f5f5f5;
+  --qty-btn-border:     #dddddd;
+
+  --badge-pending-bg:   #fff3e0;
+  --badge-pending-text: #e65100;
+  --badge-confirmed-bg: #e8f5e9;
+  --badge-confirmed-text:#2e7d32;
+  --badge-failed-bg:    #ffebee;
+  --badge-failed-text:  #c62828;
+
+  --warning-bg:         #fff3e0;
+  --warning-text:       #e65100;
+
+  --link-color:         #1565c0;
+
+  --header-bg:            #1565c0;
+  --header-brand-color:   #ffffff;
+  --header-tagline-color: rgba(255, 255, 255, 0.65);
+  --header-avatar-bg:     #ffffff;
+  --header-avatar-color:  #1565c0;
+  --header-avatar-border: rgba(255, 255, 255, 0.5);
+
+  --dropdown-bg:                #ffffff;
+  --dropdown-shadow:            0 8px 40px rgba(0, 0, 0, 0.18);
+  --dropdown-top-bg:            #1565c0;
+  --dropdown-top-color:         rgba(255, 255, 255, 0.8);
+  --dropdown-profile-bg:        #eef3fc;
+  --dropdown-avatar-large-bg:   #1565c0;
+  --dropdown-avatar-large-color:#ffffff;
+  --dropdown-item-active-bg:    #dce8fb;
+  --dropdown-item-active-color: #1565c0;
+  --admin-badge-bg:             #1565c0;
+  --admin-badge-color:          #ffffff;
+}
+
+/* ── Dark theme ─────────────────────────────────────────────────────────── */
+[data-theme="dark"] {
+  --bg-page:            #0f1120;
+  --bg-surface:         #1a1f3a;
+  --bg-surface-alt:     #1e2444;
+  --bg-surface-raised:  #252d50;
+  --border:             #2e3558;
+  --border-subtle:      #252d50;
+
+  --text-primary:       #e8e8f0;
+  --text-secondary:     #9aa0bc;
+  --text-muted:         #5e6585;
+
+  --accent:             #f0c060;
+  --accent-hover-bg:    rgba(240, 192, 96, 0.12);
+  --btn-primary-bg:     #f0c060;
+  --btn-primary-text:   #1a1f3a;
+
+  --danger:             #ef5350;
+  --danger-hover-bg:    rgba(239, 83, 80, 0.12);
+  --danger-text:        #ef5350;
+
+  --price-color:        #66bb6a;
+  --stock-in:           #f0c060;
+  --stock-out:          #ef5350;
+
+  --input-bg:           #1e2444;
+  --input-border:       #2e3558;
+  --input-text:         #e8e8f0;
+
+  --qty-btn-bg:         #252d50;
+  --qty-btn-border:     #2e3558;
+
+  --badge-pending-bg:   rgba(255, 183, 77, 0.14);
+  --badge-pending-text: #ffb74d;
+  --badge-confirmed-bg: rgba(102, 187, 106, 0.14);
+  --badge-confirmed-text:#66bb6a;
+  --badge-failed-bg:    rgba(239, 83, 80, 0.14);
+  --badge-failed-text:  #ef5350;
+
+  --warning-bg:         rgba(255, 152, 0, 0.12);
+  --warning-text:       #ffb74d;
+
+  --link-color:         #f0c060;
+
+  --header-bg:            #1a1f3a;
+  --header-brand-color:   #f0c060;
+  --header-tagline-color: rgba(255, 255, 255, 0.45);
+  --header-avatar-bg:     #f0c060;
+  --header-avatar-color:  #1a1f3a;
+  --header-avatar-border: rgba(240, 192, 96, 0.4);
+
+  --dropdown-bg:                #1e2444;
+  --dropdown-shadow:            0 8px 40px rgba(0, 0, 0, 0.5);
+  --dropdown-top-bg:            #1a1f3a;
+  --dropdown-top-color:         rgba(255, 255, 255, 0.55);
+  --dropdown-profile-bg:        #252d50;
+  --dropdown-avatar-large-bg:   #f0c060;
+  --dropdown-avatar-large-color:#1a1f3a;
+  --dropdown-item-active-bg:    rgba(240, 192, 96, 0.12);
+  --dropdown-item-active-color: #f0c060;
+  --admin-badge-bg:             #f0c060;
+  --admin-badge-color:          #5d3a00;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

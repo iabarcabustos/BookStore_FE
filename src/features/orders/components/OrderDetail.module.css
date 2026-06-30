@@ -1,0 +1,135 @@
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--bg-surface);
+  padding: 28px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.backBtn {
+  margin-bottom: 20px;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  transition: background 0.15s;
+}
+
+.backBtn:hover {
+  background: var(--bg-surface-alt);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.heading {
+  font-size: 1.3rem;
+  font-family: monospace;
+  color: var(--text-primary);
+}
+
+.failureAlert {
+  color: var(--danger);
+  background: var(--danger-hover-bg);
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.pendingNotice {
+  color: var(--warning-text);
+  background: var(--warning-bg);
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.term {
+  font-weight: 600;
+  min-width: 70px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.value {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.table thead tr {
+  border-bottom: 2px solid var(--border);
+  text-align: left;
+}
+
+.table th {
+  padding-bottom: 8px;
+  color: var(--text-secondary);
+}
+
+.table th:not(:first-child) {
+  text-align: right;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.table td {
+  padding: 8px 0;
+}
+
+.table td:not(:first-child) {
+  text-align: right;
+}
+
+.table tfoot td:first-child {
+  padding-top: 12px;
+  font-weight: 600;
+}
+
+.table tfoot td:last-child {
+  padding-top: 12px;
+  text-align: right;
+  font-weight: 700;
+  color: var(--price-color);
+}
+
+.error {
+  color: var(--danger);
+}

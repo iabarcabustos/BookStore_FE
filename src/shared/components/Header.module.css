@@ -1,0 +1,258 @@
+/* ── Header bar ──────────────────────────────────────────────────────── */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  height: 68px;
+  background: var(--header-bg);
+  transition: background 0.2s;
+  border-radius: 10px;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+}
+
+/* ── Brand ───────────────────────────────────────────────────────────── */
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brandName {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--header-brand-color);
+  letter-spacing: 0.3px;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.brandTagline {
+  font-size: 0.72rem;
+  color: var(--header-tagline-color);
+  font-style: italic;
+  letter-spacing: 0.1px;
+}
+
+/* ── Avatar button ───────────────────────────────────────────────────── */
+
+.userMenu {
+  position: relative;
+}
+
+.avatarBtn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--header-avatar-bg);
+  color: var(--header-avatar-color);
+  font-size: 0.88rem;
+  font-weight: 800;
+  border: 2px solid var(--header-avatar-border);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+.avatarBtn:hover {
+  opacity: 0.88;
+  transform: scale(1.05);
+}
+
+/* ── Dropdown ────────────────────────────────────────────────────────── */
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 12px);
+  width: 296px;
+  background: var(--dropdown-bg);
+  border-radius: 12px;
+  box-shadow: var(--dropdown-shadow);
+  overflow: hidden;
+  z-index: 200;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.dropdownTop {
+  background: var(--dropdown-top-bg);
+  padding: 10px 18px;
+  font-size: 0.78rem;
+  color: var(--dropdown-top-color);
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  transition: background 0.2s;
+}
+
+/* ── Profile block ───────────────────────────────────────────────────── */
+
+.dropdownProfile {
+  padding: 22px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: var(--dropdown-profile-bg);
+  transition: background 0.2s;
+}
+
+.avatarLarge {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: var(--dropdown-avatar-large-bg);
+  color: var(--dropdown-avatar-large-color);
+  font-size: 1.5rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+  font-family: Georgia, serif;
+  transition: background 0.2s, color 0.2s;
+}
+
+.profileName {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.adminBadge {
+  padding: 2px 8px;
+  background: var(--admin-badge-bg);
+  color: var(--admin-badge-color);
+  border-radius: 10px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.profileEmail {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ── Divider ─────────────────────────────────────────────────────────── */
+
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 4px 0;
+}
+
+/* ── Section label ───────────────────────────────────────────────────── */
+
+.sectionLabel {
+  margin: 6px 20px 2px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: var(--text-muted);
+}
+
+/* ── Items ───────────────────────────────────────────────────────────── */
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 11px 20px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background 0.12s;
+}
+
+.dropdownItem:hover {
+  background: var(--accent-hover-bg);
+}
+
+.dropdownItemActive {
+  background: var(--dropdown-item-active-bg);
+  font-weight: 600;
+  color: var(--dropdown-item-active-color);
+}
+
+.dropdownItemDanger {
+  color: var(--danger);
+}
+
+.dropdownItemDanger:hover {
+  background: var(--danger-hover-bg);
+}
+
+.itemIcon {
+  font-size: 1rem;
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ── Theme toggle ─────────────────────────────────────────────────────── */
+
+.themeToggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 11px 20px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background 0.12s;
+}
+
+.themeToggle:hover {
+  background: var(--accent-hover-bg);
+}
+
+.themeToggleTrack {
+  width: 36px;
+  height: 20px;
+  border-radius: 10px;
+  background: #ccc;
+  position: relative;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.themeToggleTrackOn {
+  background: #f0c060;
+}
+
+.themeToggleThumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.themeToggleThumbOn {
+  transform: translateX(16px);
+}

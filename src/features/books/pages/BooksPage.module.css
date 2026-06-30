@@ -1,0 +1,22 @@
+.heading {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text-primary);
+}
+
+.layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.bookListArea {
+  flex: 1;
+  min-width: 0;
+}
+
+.cartArea {
+  width: 300px;
+  flex-shrink: 0;
+}
